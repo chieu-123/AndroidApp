@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content xmlns:tools="http://schemas.android.com/tools">
+    <!-- Include database -->
+    <include domain="database" path="." />
+
+    <!-- Include shared preferences -->
+    <include domain="sharedpref" path="." />
+
+    <!-- Exclude cache -->
+    <exclude domain="file" path="cache"
+        tools:ignore="FullBackupContent" />
+</full-backup-content>

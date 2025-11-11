@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Internal files directory -->
+    <files-path
+        name="observations"
+        path="observations/" />
+
+    <!-- Cache directory for temporary camera files -->
+    <cache-path
+        name="camera_cache"
+        path="camera/" />
+
+    <!-- External cache for temp files -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+</paths>

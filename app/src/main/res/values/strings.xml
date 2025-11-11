@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">M-Hike</string>
+    <string name="app_logo">App Logo</string>
+    <!--Buttons-->
+    <string name="btn_add">ADD</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_update">Update</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_save_hike">Save Hike</string>
+    <string name="btn_save_observation">Save Observation</string>
+    <string name="btn_use_current_location">Use Current Location as Start</string>
+    <!--Labels-->
+    <string name="label_location">Location *</string>
+    <string name="label_parking_available">Parking Available</string>
+    <string name="label_date">Date</string>
+    <string name="label_length">Length</string>
+    <string name="label_est_time">Est. time</string>
+    <string name="label_route_map">Route Map</string>
+    <string name="label_observations">Observations</string>
+    <string name="label_latitude">Latitude</string>
+    <string name="label_longitude">Longitude</string>
+    <string name="label_photos_optional">📸 Photos (Optional)</string>
+    <string name="label_gps_location">GPS Location</string>
+    <string name="label_time_auto">Time (Auto-generated)</string>
+    <!--Status-->
+    <string name="status_not_started">Not Started</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_completed">Completed</string>
+    <!--Home-->
+    <string name="add_hike">Add Hike</string>
+    <string name="content_desc_search">Search</string>
+    <string name="hint_search">Find trails</string>
+    <string name="content_desc_filter">Filter</string>
+    <string name="content_desc_delete_all">Delete all hikes</string>
+    <string name="content_desc_add_hike">Add new hike</string>
+    <string name="content_desc_no_hikes">No hikes</string>
+    <string name="empty_hikes_title">No hikes yet</string>
+    <string name="empty_hikes_subtitle">Tap + to add your first hike</string>
+    <!--Filter option-->
+    <string name="filter_name">Name</string>
+    <string name="filter_location">Location</string>
+    <string name="filter_date_range">Date Range</string>
+    <string name="filter_length_range">Length Range</string>
+    <string name="hint_min_length">Min Length (km)</string>
+    <string name="hint_max_length">Max Length (km)</string>
+    <!--Add, Edit Hike -->
+    <string name="title_add_new_hike">Add New Hike</string>
+    <string name="hint_name_of_hike">Name of Hike *</string>
+    <string name="hint_start_location">Start Location</string>
+    <string name="hint_end_location">End Location</string>
+    <string name="hint_length_of_hike">Length of Hike (km) *</string>
+    <string name="hint_date">Date *</string>
+    <string name="hint_parking_fee">Parking Fee ($)</string>
+    <string name="hint_difficulty">Difficulty *</string>
+    <string name="hint_duration">Duration (Estimated Time) *</string>
+    <string name="hint_status">Status *</string>
+    <string name="hint_description">Description (Optional)</string>
+    <string name="default_length">0.0</string>
+    <string name="default_parking_fee">0</string>
+    <!--Hike Detail-->
+    <string name="content_desc_hike_image">Hike image</string>
+    <string name="observations_count">Observations (%1$d)</string>
+    <string name="content_desc_no_observations">No observations</string>
+    <string name="empty_observations_title">No observations yet</string>
+    <string name="empty_observations_subtitle">Start the hike to add observations</string>
+    <string name="content_desc_add_observation">Add observation</string>
+    <string name="no_description">No description provided.</string>
+    <!--Add, Edit Observation -->
+    <string name="title_add_observation">Add Observation</string>
+    <string name="title_edit_observation">Edit Observation</string>
+    <string name="hint_observation">Observation *</string>
+    <string name="placeholder_value">--</string>
+    <string name="content_desc_refresh_location">Refresh location</string>
+    <string name="observation_photo">Observation photo</string>
+    <string name="delete_photo">Remove photo</string>
+    <string name="toast_photo_added">Photo added</string>
+    <string name="parking_available">Yes</string>
+    <string name="parking_not_available">No</string>
+    <!--Format string-->
+    <string name="photo_count">📸 %1$d</string>
+    <string name="photo_count_format">%1$d/10 photos</string>
+    <string name="date_range_format">From %1$s to %2$s</string>
+    <string name="length_range_format">%1$.1f - %2$.1f km</string>
+    <string name="format_length_km">%.2f km</string>
+    <string name="format_duration_hours_minutes">Est. %1$dh %2$dm</string>
+    <string name="format_duration_minutes">Est. %dm</string>
+    <string name="duration_hours_minutes">%1$d hrs %2$d min</string>
+    <string name="duration_minutes_only">%1$d min</string>
+    <string name="duration_unknown">Est. </string>
+    <string name="date_short_format">%1$s/%2$s/%3$s</string>
+    <!--EMOJIS-->
+    <string name="separator_dot"> • </string>
+    <string name="emoji_refresh">🔄</string>
+    <string name="emoji_location">📍 </string>
+    <!--MISC-->
+    <string name="unknown_location">Unknown location</string>
+
+</resources>

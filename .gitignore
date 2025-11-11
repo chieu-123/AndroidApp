@@ -1,0 +1,22 @@
+# Ignore Android Studio local config
+/local.properties
+
+# Gradle
+.gradle/
+build/
+*/build/
+
+# IDE
+.idea/
+*.iml
+
+# Signing
+*.jks
+*.keystore
+
+# Captures
+captures/
+
+# Native builds
+.externalNativeBuild/
+.cxx/

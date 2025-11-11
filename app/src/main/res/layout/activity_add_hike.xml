@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#FFFFFF">
+
+        <!-- Toolbar/Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_add_new_hike"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_700"
+            android:layout_marginBottom="16dp"
+            tools:ignore="TextViewEdits" />
+
+        <!-- Name of Hike -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilHikeName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_name_of_hike"
+            app:errorEnabled="true"
+            android:layout_marginBottom="12dp"
+            tools:ignore="TextFields">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etHikeName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:maxLines="1"
+                tools:ignore="VisualLintTextFieldSize" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Location Section Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_location"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            tools:ignore="TextViewEdits" />
+
+        <!-- Start Location Search -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilStartLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_start_location"
+            app:endIconMode="clear_text"
+            app:startIconDrawable="@android:drawable/ic_menu_mylocation"
+            android:layout_marginBottom="8dp"
+            tools:ignore="TextFields">
+
+            <AutoCompleteTextView
+                android:id="@+id/actvStartLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:inputType="text"
+                android:maxLines="1"
+                android:completionThreshold="3"
+                android:hint="@string/hint_start_location"
+                tools:ignore="VisualLintTextFieldSize,LabelFor" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Use Current Location Button -->
+        <Button
+            android:id="@+id/btnUseCurrentLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_use_current_location"
+            android:backgroundTint="@color/green_button"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="8dp"
+            tools:ignore="VisualLintButtonSize" />
+
+        <!-- End Location Search -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilEndLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_end_location"
+            app:endIconMode="clear_text"
+            app:startIconDrawable="@android:drawable/ic_menu_compass"
+            android:layout_marginBottom="12dp"
+            tools:ignore="TextFields">
+
+            <AutoCompleteTextView
+                android:id="@+id/actvEndLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:inputType="text"
+                android:maxLines="1"
+                android:completionThreshold="3"
+                tools:ignore="VisualLintTextFieldSize,LabelFor" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Map Container -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="4dp">
+
+            <androidx.fragment.app.FragmentContainerView
+                android:id="@+id/mapFragment"
+                android:name="com.google.android.gms.maps.SupportMapFragment"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                tools:ignore="FragmentTagUsage"
+                />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Map Instruction -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            android:textStyle="italic"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginBottom="12dp"
+            tools:ignore="TextViewEdits" />
+
+        <!-- Length of Hike (Auto-calculated) -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilLength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_length_of_hike"
+            android:layout_marginBottom="12dp"
+            tools:ignore="TextFields">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etLength"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:enabled="false"
+                android:text="@string/default_length"
+                tools:ignore="VisualLintTextFieldSize" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Date -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_date"
+            app:errorEnabled="true"
+            android:layout_marginBottom="12dp"
+            tools:ignore="TextFields">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:focusable="false"
+                android:clickable="true"
+                android:inputType="none"
+                android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+                tools:ignore="VisualLintTextFieldSize" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Parking Checkbox -->
+        <CheckBox
+            android:id="@+id/cbParking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_parking_available"
+            android:layout_marginBottom="8dp"
+            tools:ignore="VisualLintButtonSize" />
+
+        <!-- Parking Fee -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilParkingFee"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_parking_fee"
+            android:visibility="gone"
+            android:layout_marginBottom="12dp"
+            tools:ignore="TextFields">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etParkingFee"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:text="@string/default_parking_fee"
+                tools:ignore="VisualLintTextFieldSize" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Difficulty Dropdown -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilDifficulty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_difficulty"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            app:errorEnabled="true"
+            android:layout_marginBottom="12dp"
+            tools:ignore="TextFields">
+
+            <AutoCompleteTextView
+                android:id="@+id/actvDifficulty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none"
+                tools:ignore="VisualLintTextFieldSize,LabelFor" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Duration (Time Picker) -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_duration"
+            app:errorEnabled="true"
+            android:layout_marginBottom="12dp"
+            tools:ignore="TextFields">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDuration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:focusable="false"
+                android:clickable="true"
+                android:inputType="none"
+                android:drawableEnd="@android:drawable/ic_menu_recent_history"
+                tools:ignore="VisualLintTextFieldSize" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Status Dropdown -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_status"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            app:errorEnabled="true"
+            android:layout_marginBottom="12dp"
+            tools:ignore="TextFields">
+
+            <AutoCompleteTextView
+                android:id="@+id/actvStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none"
+                tools:ignore="VisualLintTextFieldSize,LabelFor" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Description (Optional) -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_description"
+            android:layout_marginBottom="12dp"
+            tools:ignore="TextFields">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:minLines="3"
+                android:maxLines="5"
+                android:gravity="top"
+                tools:ignore="VisualLintTextFieldSize" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/btn_cancel"
+                android:layout_marginEnd="8dp"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                tools:ignore="VisualLintButtonSize" />
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/btn_save_hike"
+                style="?android:attr/buttonBarStyle"
+                tools:ignore="VisualLintButtonSize" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
